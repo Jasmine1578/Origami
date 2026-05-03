@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    <title>Уроки оригами</title>
+{% endblock %}
+
+{% block content %}
+<h1 class="title_1">Уроки оригами</h1>
+<div class="lessons">
+    {% for val in lessons %}
+        <div class="card_1">
+            <div class="card-video">
+                <iframe class="video"
+                src="{{val.media_url}}?autoplay=0&modestbranding=1&controls=1&fmt=1&rel=0&showinfo=0&iv_load_policy=3"
+                loading= "lazy"
+                frameborder="0"
+                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+                </iframe>
+            </div>
+            <h2>{{val.title}}</h2>
+        </div>
+    {% endfor %}
+</div>
+{% endblock %}

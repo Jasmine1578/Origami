@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    <title>Примеры готовых работ</title>
+{% endblock %}
+
+{% block content %}
+<h1 class="title">Примеры готовых работ</h1>
+<div class="products">
+    {% for val in products %}
+        <div class="card">
+            <div class="card-image">
+                <img src="{{url_for('static', filename=val.image_url)}}">  
+            </div>
+            <h2>{{val.title}}</h2>
+            <p>{{val.description}}</p>
+        </div>
+    {% endfor %}
+</div>
+{% endblock %}

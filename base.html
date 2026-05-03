@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='style.css')}}">
+    {% block title %}
+    <title>Базовая страница</title>
+    {% endblock %}
+</head>
+<body>
+    <div id="menu">
+        <a id="logo" href="{{url_for('main')}}">Нет оригами - нет жизни</a>
+        <a id="logo_1" href="{{url_for('bd')}}">Примеры готовых работ</a>
+        <a id="logo_1" href="{{url_for('media')}}">Уроки оригами</a>
+    </div>
+    {% block content %}
+    <h1>Base Page</h1>
+    {% endblock %}
+</body>
+</html>

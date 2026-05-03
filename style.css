@@ -1,0 +1,339 @@
+/*https://colorscheme.ru/#0O32Pax--k.GB*/
+@import url('https://fonts.googleapis.com/css2?family=Caveat&family=Marck+Script&display=swap');
+
+*
+{
+	margin: 0;
+	padding: 0;
+	font-family: 'Caveat', cursive;
+}
+
+html, body
+{
+	width: 100%;
+	height: 100%;
+}
+
+#menu
+{
+	background: #FFEAC8;
+	height: 50px;
+	border-radius: 0 0 10px 10px;
+	padding-top: 15px;
+	text-align: right;
+	padding-right: 20px;
+	top: 5px;
+}
+
+#menu a
+{
+	color: #C65AAE;
+	text-decoration-line: none;
+	margin: 10px 10px;
+	font-size: 2em;
+}
+
+#menu a:hover
+{
+	color: #D6BF9B;
+	text-decoration-line: underline;
+}
+
+#logo
+{
+	position: absolute;
+	font-size: 3em;
+	left: 10px;
+	top: 1px;
+	font-family: 'Marck Script', cursive;
+}
+
+#logo_1
+{
+	font-size: 3em;
+	left: 10px;
+	top: 1px;
+	font-family: 'Marck Script', cursive;
+}
+
+.title
+{
+	background: #F7FFDF;
+	color: #C65AAE;
+	font-size: 2.5em;
+	font-family: 'Marck Script', cursive;
+}
+
+.products
+{
+	display: flex;
+	justify-content: center;
+	font-size: 1.3em;
+	flex-wrap: wrap;
+	background: #F7FFDF;
+	color: #C65AAE;
+}
+
+.card
+{
+	background: #FFDEAB;
+	width: 300px;
+	margin: 20px;
+	padding-bottom: 20px;
+	border-radius: 5px;
+	transition: all .10s;
+	margin-bottom: 20px;
+}
+
+.card-image
+{
+	height: 300px;
+	margin-bottom: 20px;
+}
+
+.card-image img
+{
+	width: 100%;
+	height: 100%;
+}
+
+.card:hover
+{
+	background: #D6BF9B;
+}
+
+.card h2
+{
+	text-align: center;
+	user-select: none;
+}
+
+.card p
+{
+	text-align: justify;
+	margin: 5px;
+	user-select: none;
+}
+
+h1
+{
+	text-align: center;
+	user-select: none;
+}
+
+.title_1
+{
+	background: #F7FFDF;
+	color: #C65AAE;
+	font-size: 2.5em;
+	font-family: 'Marck Script', cursive;
+
+}
+
+.lessons
+{
+	display: flex;
+	justify-content: center;
+	font-size: 1.2em;
+	flex-wrap: wrap;
+	background: #F7FFDF;
+	color: #C65AAE;
+}
+
+.card_1
+{
+	background: #FFDEAB;
+	margin: 10px;
+	padding-bottom: 10px;
+	border-radius: 5px;
+	transition: all .10s;
+	margin-bottom: 10px;
+}
+
+.card-video
+{
+	margin-bottom: 10px;
+}
+
+.video
+{
+	width: 560px;
+  height:  315px;
+}
+
+.card_1:hover
+{
+	background: #D6BF9B;
+}
+
+.card_1 h2
+{
+	text-align: center;
+	user-select: none;
+}
+
+button
+{
+  border: none;
+  background-color: #D6BF9B;
+  border-radius: 2px;
+  height: 70px;
+  width: 320px;
+  text-transform: uppercase;
+  font-size: 30px;
+}
+
+.button
+{
+	color: #F7FFDF;
+	user-select: none;
+	font-family: 'Caveat', cursive;
+	text-decoration-line: none;
+}
+
+.button:hover
+{
+	color: #FFDEAB;
+}
+
+video
+{
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.header
+{
+  position: relative;
+  height: 91vh;
+  text-align: center;
+  justify-content: center;
+  user-select: none;
+  color: #ACC65A;
+  font-size: 3em;
+}
+
+.iris_img
+{
+	display:block;
+	margin:auto;
+	float: left;
+	padding-right: 10px;
+  padding-bottom: 10px;
+}
+
+.text_0
+{
+	background: url(/static/images/gr14.jpg);
+	background-size: 100% 100%;
+}
+
+.text
+{
+	text-indent: 30px;
+	overflow-wrap: break-word;
+	font-size: 1.8em;
+	color: #C69C5A;
+	user-select: none;
+	margin: 10px 70px 10px;
+	background: rgba(255, 255, 255, 0.6);
+	border-radius: 10px;
+}
+
+.text_1
+{
+	font-size: 2.5em;
+	text-align: center;
+	color: #C65AAE;
+	user-select: none;
+	margin: 0px 70px 10px;
+	font-family: 'Marck Script', cursive;
+}
+
+.header_1
+{
+  height: 18vh;
+  text-align: center;
+  user-select: none;
+  color: #50390D;
+  font-size: 3em;
+}
+
+.button_1 
+{
+  background-color: #FFEAC8;
+  border-radius: 4px;
+  height: 70px;
+  width: 320px;
+  font-size: 30px;
+}
+
+.button_2
+{
+	color: #FFABED;
+	font-family: 'Caveat', cursive;
+	text-decoration-line: none;
+}
+
+.button_2:hover
+{
+	color: #D6BF9B;
+}
+
+.video_1
+{
+	text-align: center;
+}
+
+.video_2
+{
+	width: 560px;
+  height:  315px;
+}
+
+.text_2
+{
+	background: url(/static/images/gr18.jpg);
+	background-size: 100% 100%;
+}
+
+.text_3
+{
+	text-indent: 30px;
+	overflow-wrap: break-word;
+	font-size: 1.8em;
+	color: #C65AAE;
+	user-select: none;
+	margin: 10px 70px 10px;
+	background: rgba(255, 255, 255, 0.4);
+	border-radius: 10px;
+}
+
+.girl_img
+{
+	display:block;
+	margin:auto;
+	float: left;
+	padding-right: 10px;
+  padding-bottom: 10px;
+}
+
+.crane_img
+{
+	display:block;
+	margin:auto;
+	float: left;
+	padding-right: 10px;
+  padding-bottom: 10px;
+}
+
+.video_3
+{
+	width: 560px;
+  height:  315px;
+	padding-left: 15px;
+}
